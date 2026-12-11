@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OrangeHRM QA Take-Home Assignment
 
 ## 1. Application selected
@@ -109,3 +110,7 @@ Use multiple focused commits, for example:
 2. `test(ui): add Selenium POM login tests`
 3. `test(api): add Rest Assured API scenarios`
 4. `docs: add setup and execution instructions`
+=======
+# OrangeHRM-UI-test
+QA Engineer Take-Home Assignment – Manual Testing, Selenium UI Automation and REST API Testing.
+>>>>>>> 94279013a1678188f593f31a73e2f1e71b89e29f
